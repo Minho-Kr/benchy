@@ -1,0 +1,18 @@
+[package]
+name = "benchy"
+version = "0.1.0"
+edition = "2021"
+authors = ["Minho"]
+description = "Command-line benchmarking with peak memory, CI regression guard and self-contained HTML reports"
+license = "LicenseRef-Proprietary"
+repository = "https://github.com/Minho-Kr/benchy"
+publish = false
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
